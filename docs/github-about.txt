@@ -1,0 +1,1 @@
+Research-only clinical evidence assistant with reviewed-study retrieval, safety triage, clinician escalation, and unit-tested Python domain logic.
