@@ -1,5 +1,8 @@
 # MedAgent | Clinical Research AI
 
+![medagent-clinical-ai-platform portfolio hero graphic](docs/hero.svg)
+
+
 **A research-only healthcare evidence assistant that searches reviewed studies and escalates clinical decisions to qualified professionals.**
 
 ![MedAgent | Clinical Research AI — architecture overview](docs/overview.svg)
